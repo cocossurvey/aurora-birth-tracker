@@ -1,4 +1,5 @@
 /**
+ * @OnlyCurrentDoc
  * Aurora Birth Tracker sync.
  * Bound to a Google Sheet. Deploy as a web app: Execute as "Me", access "Anyone".
  * Each row is one record: family code, record id, last-updated time, JSON.
